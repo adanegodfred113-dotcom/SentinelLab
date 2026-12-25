@@ -50,3 +50,9 @@ Every event, alert, reading, and chart strictly declares its data origin (`LIVE`
 - [ARCHITECTURE.md](ARCHITECTURE.md) — System design, modules, database schema, data flow
 - [SECURITY.md](SECURITY.md) — Security model, LAN authentication, subnet guardrails, limitations
 - [TESTING.md](TESTING.md) — Automated test suite, verification results, and environment notes
+
+
+##Author
+  Adane Godfred Amofah 
+  BSc. Computer Engineering 
+  Ghana Communication Technology University 
