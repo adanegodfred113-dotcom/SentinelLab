@@ -52,7 +52,7 @@ Every event, alert, reading, and chart strictly declares its data origin (`LIVE`
 - [TESTING.md](TESTING.md) — Automated test suite, verification results, and environment notes
 
 
-##Author
+##Author:
   Adane Godfred Amofah 
   BSc. Computer Engineering 
   Ghana Communication Technology University 
