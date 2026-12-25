@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --sl-bg: #070b14;
+  --sl-surface: #0d1526;
+  --sl-surface-elevated: #111b31;
+  --sl-border: #1d2a45;
+  --sl-text: #e2e8f0;
+  --sl-muted: #8b9bb8;
+  --sl-accent: #22d3ee;
+  scrollbar-color: #2b3c5e #0b1120;
+  accent-color: #22d3ee;
+}
+
+html.light {
+  color-scheme: light;
+  --sl-bg: #f1f5f9;
+  --sl-surface: #ffffff;
+  --sl-surface-elevated: #f8fafc;
+  --sl-border: #cbd5e1;
+  --sl-text: #0f172a;
+  --sl-muted: #475569;
+  --sl-accent: #0284c7;
+  scrollbar-color: #94a3b8 #e2e8f0;
+  accent-color: #0284c7;
+}
+
+body {
+  background-color: var(--sl-bg);
+  color: var(--sl-text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.sl-card {
+  background-color: var(--sl-surface);
+  border: 1px solid var(--sl-border);
+  border-radius: 0.75rem;
+}
+
+.sl-panel {
+  background-color: var(--sl-surface-elevated);
+  border: 1px solid var(--sl-border);
+  border-radius: 0.625rem;
+}
+
+.sl-input {
+  background-color: var(--sl-bg);
+  border: 1px solid var(--sl-border);
+  color: var(--sl-text);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.sl-input:focus {
+  outline: none;
+  border-color: var(--sl-accent);
+  box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.2);
+}
+
+.sl-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(460px, 65vh);
+}
+
+.sl-table-wrapper table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.sl-table-wrapper thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background-color: var(--sl-surface-elevated);
+}
+
+dialog.sl-dialog {
+  background-color: var(--sl-surface);
+  color: var(--sl-text);
+  border: 1px solid var(--sl-border);
+  border-radius: 0.875rem;
+  padding: 0;
+  max-width: min(560px, 94vw);
+  width: 100%;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+dialog.sl-dialog::backdrop {
+  background-color: rgba(2, 6, 23, 0.72);
+  backdrop-filter: blur(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
